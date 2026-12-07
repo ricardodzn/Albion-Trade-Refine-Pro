@@ -8,7 +8,7 @@ Ferramenta de análise de mercado para **Albion Online** (servidor Europa).<br>
 Identifica as operações mais rentáveis — transporte, Black Market, refinação, criação, flip e encantamento — com preços reais e lucro líquido calculado.
 
 [![Última versão](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=vers%C3%A3o&color=c9a45c)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
-[![Transferências](https://img.shields.io/github/downloads/ricardodzn/Albion-Trade-Refine-Pro/total?label=transfer%C3%AAncias&color=2ea043)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
+[![Downloads dos instaladores](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-relat%C3%B3rio-394EFF?logo=virustotal&logoColor=white)](#segurança-e-privacidade)
 ![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
 ![Idiomas](https://img.shields.io/badge/idiomas-PT%20%7C%20EN-555)
@@ -69,6 +69,8 @@ Princípios do projeto:
 | `AlbionTradeRefinePro-win-Setup.exe` | Instalador recomendado, com atualizações automáticas |
 | `AlbionTradeRefinePro-win-Portable.zip` | Versão portátil, sem instalação |
 | `SHA256SUMS.txt` | Somas de verificação SHA-256 de todos os ficheiros |
+
+O botão **downloads** no topo conta os downloads do instalador e da versão portátil em todos os Releases, atualizado de 6 em 6 horas. As verificações automáticas de atualização da aplicação não entram nessa contagem.
 
 > **Aviso do Windows SmartScreen:** o instalador ainda não tem assinatura digital comercial, pelo que o Windows pode mostrar um aviso nas primeiras transferências. Para continuar, escolher **Mais informações › Executar mesmo assim**. A integridade do ficheiro pode ser confirmada pelo SHA-256 e pelo VirusTotal (ver abaixo).
 

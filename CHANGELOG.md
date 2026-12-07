@@ -7,6 +7,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ### Repositório (GitHub)
 - **O código-fonte passou a ser privado.** A página pública mostra agora só o necessário para quem usa a app: os instaladores (Releases), as notas de cada versão, este changelog e o README. As atualizações automáticas das apps já instaladas continuam a funcionar, porque os Releases 0.29.0, 0.29.1 e 0.30.0 foram copiados para a página pública.
+- **Botão «downloads» real:** conta apenas os downloads do instalador e da versão portátil em todos os Releases, sem as verificações automáticas de atualização da aplicação. É recalculado a cada 6 horas e sempre que sai uma versão nova.
 - README reescrito com um tom mais profissional, com visão geral e princípios do projeto, tabelas de funcionalidades, ficheiros e requisitos do sistema, uma secção de segurança e privacidade, a estrutura do código e como pedir suporte.
 
 ## [0.30.0] — 2026-12-06

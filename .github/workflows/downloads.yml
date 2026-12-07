@@ -21,9 +21,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          total=$(gh api "repos/${GITHUB_REPOSITORY}/releases" --paginate \
-            --jq '[.[].assets[] | select(.name | test("-Setup\.exe$|-Portable\.zip$")) | .download_count] | add // 0' \
-            | awk '{s+=$1} END {print s+0}')
+          set -euo pipefail
+          total=$(gh api "repos/${GITHUB_REPOSITORY}/releases" --paginate             --jq '.[].assets[] | select((.name | endswith("-Setup.exe")) or (.name | endswith("-Portable.zip"))) | .download_count'             | awk '{s+=$1} END {print s+0}')
           echo "Downloads dos instaladores: $total"
           printf '{"schemaVersion":1,"label":"downloads","message":"%s","color":"2ea043","namedLogo":"windows"}\n' "$total" > badges/downloads.json
       - name: Guardar

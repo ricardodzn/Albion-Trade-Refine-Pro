@@ -5,6 +5,17 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+### Aplicação — Economia Pessoal, fase 3: ecrã «Economia Pessoal»
+- **Nova entrada no menu** (Inteligência › Economia Pessoal) com 7 indicadores:
+  - total de vendas, total de compras e lucro comercial;
+  - perdas PvP (custo real e estimado à parte);
+  - lucro líquido, marcado como ESTIMATIVA quando inclui perdas avaliadas ao mercado;
+  - prata ganha por dia e prata perdida por dia.
+- **Filtros:** hoje, últimos 7 dias, últimos 30 dias, este mês e histórico completo.
+- **Gráfico diário:** lucro comercial a verde e perdas PvP a vermelho.
+- **Histórico de transações** (compras e vendas registadas, com o lucro de cada venda) e **histórico de mortes** (com o valor perdido e a origem do valor).
+- Compras e vendas vêm do Profit Tracker, com os mesmos cálculos; as perdas vêm das mortes do killboard (fases 1 e 2). Nada é inventado: sem registos, os valores ficam a zero e o ecrã explica porquê.
+
 ### Aplicação — Economia Pessoal, fase 2: valor das perdas
 - **Cada morte mostra o valor do que levavas,** item a item e no total, com a origem de cada valor:
   - **custo real**, quando registaste a compra desse item e qualidade no Profit Tracker;

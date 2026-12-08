@@ -5,7 +5,61 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+### Aplicação — Economia Pessoal, fase 2: valor das perdas
+- **Cada morte mostra o valor do que levavas,** item a item e no total, com a origem de cada valor:
+  - **custo real**, quando registaste a compra desse item e qualidade no Profit Tracker;
+  - **mercado atual**, a venda mais barata recente nas cidades (dentro da idade máxima das Configurações), com a cidade e a idade;
+  - **preço antigo**, o último preço conhecido, assinalado a âmbar;
+  - **sem dados**, para itens não comerciáveis ou sem preço; contam 0.
+- O total separa sempre o custo real das estimativas. O Black Market e preços com datas impossíveis não contam; reparações e a parte destruída não são estimadas.
+- Nova coluna «Valor (est.)» na lista de mortes.
+
+### Aplicação — Economia Pessoal, fase 1: mortes pelo killboard
+- **Novo separador «Mortes (killboard)»** no Profit Tracker.
+  - Associa o teu personagem pelo nome. O nome só vai para a API oficial do Albion.
+  - A partir daí, a aplicação lê as tuas mortes no killboard oficial de 5 em 5 minutos (só a API pública; nada toca no jogo).
+- **Cada morte** mostra a hora, quem te matou, a zona, o IP e os itens que levavas (equipados e no inventário, com quantidade e qualidade).
+  - Mostra-se o que levavas, não o que foi destruído ou apanhado por outros: o killboard não o diz.
+- **Avisos:**
+  - aviso no ecrã sem tirar o foco ao jogo e, opcionalmente, no Discord;
+  - só das mortes depois de associares o personagem (as antigas ficam no histórico).
+- **Sem duplicados:** cada morte guarda-se uma vez (EventId único).
+- O killboard publica as mortes com alguns minutos de atraso e só mostra as 10 mais recentes.
+- **Base de dados v11:** uma tabela nova (`DeathEvents`), com cópia de segurança automática antes da migração. Os dados existentes não mudam.
+
+### Aplicação — redesign premium, fase 3: Dashboard e Centro de Decisão
+- **Best Next Move em destaque:**
+  - fundo com um toque da cor de destaque e etiqueta com ícone;
+  - ícone do item emoldurado e título maior;
+  - painel de métricas com o lucro líquido em grande, mais investimento, ROI, confiança, pontuação, risco e qualidade dos dados;
+  - explicação «porquê» num bloco próprio.
+- **Cartões KPI** com ícone, rótulo e detalhe discreto (capital, lucro realizado e potencial, capital investido, oportunidades, margem, capital necessário, favoritos).
+- O estado do mercado aparece numa pastilha por baixo do título; as ligações sublinham-se ao passar o rato.
+- **Centro de Decisão:**
+  - cada alternativa tem uma faixa à esquerda com a cor do risco;
+  - a melhor opção tem fundo e faixa de destaque;
+  - ícones das operações num quadrado suave;
+  - o veredicto tem barra lateral com a cor do resultado;
+  - cabeçalho do item maior e favoritos/recentes alinhados à esquerda.
+- Correção: textos repetidos («Risco risco muito baixo», «Dados dados bons») no Dashboard e nos alertas inteligentes.
+
+### Aplicação — redesign premium (fases 1 e 2 de 6)
+- **Novo design system** com paleta *Dark Premium* (fundos #0B0D12–#202A39, bordas #252D3B/#1D2531/#344154 e texto #F1F5F9/#A0AEC0/#697586) e **uma cor de destaque azul-violeta** em vez do dourado.
+- **Cores funcionais:** verde (lucro), vermelho (prejuízo), âmbar (atenção), **azul (informação)** e roxo (especial).
+- **Temas:** Dark Premium, **Midnight** (substitui o AMOLED) e **Light Professional**. A escolha guardada continua válida.
+- **Tipografia e espaçamentos:** escala tipográfica (26/18/15/13/11,5), raios 6/8/10, espaçamento em múltiplos de 4.
+- **Controlos redesenhados:** botões (principal, secundário e os novos fantasma e de perigo), campos, listas, interruptores, tabelas mais densas com o cabeçalho no tom do cartão, dicas e barras de progresso.
+- **Componentes globais reutilizáveis:** cartão, títulos, rótulos, legendas, pastilhas de estado, estados vazios.
+- **Barra lateral:** logótipo, nome completo e versão; a barra da página ativa cresce com uma animação curta.
+- **Barra de cima:** título da página em destaque, pesquisa Ctrl+K mais larga, e atalhos para Alertas e Configurações.
+- Correção: o cursor dos campos de texto era sempre branco e desaparecia no tema claro.
+- Verificação visual na app real: Dashboard, Radar, Transporte, Produção, Smart Buying, Centro de Decisão e Configurações, nos três temas.
+  - Corrigido: o nome da app sobrepunha-se ao botão do menu (barra lateral 12 px mais larga).
+  - Corrigido: a legenda do gráfico do Smart Buying ainda falava em «dourado».
+- Auditoria, inventário de funcionalidades e plano do redesign em `docs/redesign/01-auditoria-e-plano.md`.
+
 ### Repositório (GitHub)
+- Investigação técnica do *Automatic Economy Tracker* em `docs/investigacao/automatic-economy-tracker.md`. Cobre ficheiros locais do Albion, a API do killboard testada ao vivo, a avaliação das perdas com os preços da app, as ferramentas existentes, a arquitetura e o plano por fases. Não houve alterações à app.
 - **O código-fonte passou a ser privado.** A página pública mostra agora só o necessário para quem usa a app: os instaladores (Releases), as notas de cada versão, este changelog e o README. As atualizações automáticas das apps já instaladas continuam a funcionar, porque os Releases 0.29.0, 0.29.1 e 0.30.0 foram copiados para a página pública.
 - **Botão «downloads» real:** conta apenas os downloads do instalador e da versão portátil em todos os Releases, sem as verificações automáticas de atualização da aplicação. É recalculado a cada 6 horas e sempre que sai uma versão nova.
 - README reescrito com um tom mais profissional, com visão geral e princípios do projeto, tabelas de funcionalidades, ficheiros e requisitos do sistema, uma secção de segurança e privacidade, a estrutura do código e como pedir suporte.

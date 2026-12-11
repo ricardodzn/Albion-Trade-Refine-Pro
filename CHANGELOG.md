@@ -5,7 +5,32 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
-## [0.31.0] — 2026-12-12
+## [0.32.0] — 2026-12-11
+
+### Aplicação — Flip Caerleon → Black Market
+- **Nova entrada no menu** (Economia › Flip Black Market): o que comprar em Caerleon para vender logo ao Black Market, sem viagem.
+- **Dois modos de compra, lado a lado:**
+  - **compra direta**, às ordens de venda de Caerleon;
+  - **pedido de compra** em Caerleon, ao preço do melhor pedido atual mais a taxa de 2,5 %: mais barato, mas demora. Mostra quanto tempo deve levar a encher, ao ritmo das vendas da cidade. Só conta quando o melhor pedido está, no máximo, 30 % abaixo da venda mais barata em Caerleon: pedidos muito abaixo do mercado quase nunca enchem e davam lucros irreais.
+- **Por flip:** lucro por unidade de cada modo, o melhor modo, quantidade (pelas ordens conhecidas), investimento, lucro líquido (já sem o imposto do Black Market) e ROI.
+- **Velocidade de venda:** quantas unidades o Black Market comprou por dia, a facilidade de venda e o lucro por dia a esse ritmo.
+- **Cada preço com a sua idade:** Caerleon e Black Market em separado, a verde até 15 minutos, âmbar até 45 e vermelho depois disso. Por defeito só entram preços com menos de 3 horas (os preços do Albion Data Project têm muitas vezes 1 a 4 horas).
+- **Qualidade melhor mais barata:** o Black Market aceita qualidade igual ou superior à da ordem, por isso compara também comprar uma qualidade melhor quando sai mais barata.
+- **Atualização constante:**
+  - recalcula sozinho sempre que chegam preços novos de Caerleon ou do Black Market;
+  - confirma na API os 40 primeiros de 2 em 2 minutos e vai buscar o histórico de vendas que falte;
+  - mostra se o feed em tempo real está ligado e há quantos segundos foi atualizado.
+- Se a mesma compra serve várias ordens do Black Market (de qualidades diferentes), aparece uma só vez, com a que paga mais.
+- **Filtros e ações:** filtros, 5 ordenações, preços suspeitos («NÃO COMPRAR»), confiança, «Comprei», «Ver item» e favoritos.
+
+### Aplicação — preços mais precisos
+- **Quantidades do feed em tempo real:** quando a melhor ordem se mantinha mas apareciam outras (ou uma era vendida em parte), a quantidade disponível ficava presa à primeira vista. Agora atualiza-se. Afeta o transporte, o flip, o Black Market e tudo o que usa quantidades.
+- **Preços do topo das tabelas confirmados na API de 5 em 5 minutos** (eram 10), em Transporte, Flip na cidade, Criação, Encantar e Em alta.
+
+### Repositório (GitHub)
+- `atp espelhar` já não pára no PowerShell 5.1 do Windows quando a versão ainda não está na página pública.
+
+## [0.31.0] — 2026-12-11
 
 ### Aplicação — vendas por cidade e melhor cidade para vender
 - **Novo cartão «Vendas por cidade»** em Preços e histórico (o ecrã que abre qualquer item, incluindo pela pesquisa Ctrl+K). Para cada cidade e para o Black Market mostra:

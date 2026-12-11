@@ -5,6 +5,42 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+### Aplicação — menu reorganizado, sem ecrãs repetidos
+- **Cada assunto tem agora uma só entrada no menu.** Nenhum ecrã foi removido; os que faziam o mesmo passaram a separadores do mesmo sítio.
+- **Visão geral:** Dashboard, **Oportunidades**, Conselheiro, Favoritos e Alertas.
+  - **Oportunidades** junta o antigo «Opportunity Radar» e o «Intelligence Engine», que mostravam as mesmas oportunidades. Separadores: Todas (Radar), Pontuação e explicação, Observações, Risco, Anomalias e Histórico.
+  - **Conselheiro:** Recomendações, Plano de investimento, Simulador e Lucro por hora.
+- **Ganhar prata** (era «Economia»):
+  - **Transporte:** Para Caerleon e Black Market, **Entre quaisquer cidades** (a antiga «Arbitragem», que fazia o mesmo), Em alta, Carga mista e Calculadora.
+  - **Flip e Black Market:** Flip na cidade, **Caerleon → Black Market**, **Black Market: quantidades** (estava no Intelligence Engine) e As minhas ordens. Antes estavam em três sítios.
+  - **Produção** e **Guia da Ilha**, como estavam.
+- **Mercado e finanças** (era «Inteligência»):
+  - **Item:** as três páginas sobre um item ficam juntas — Preços e histórico, **Análise e previsão** (era «Item Intelligence») e Centro de Decisão.
+  - **As minhas finanças:** Resumo do período (era «Economia Pessoal»), Profit Tracker, Compras/vendas e capital, Mortes (killboard) e Histórico de simulações. Antes estavam em duas entradas.
+- **Jogabilidade:** Builds, **Equipamento** (agora com o **Smart Buying**, que estava sozinho numa categoria própria, Comparar tiers e IP, e Base de dados), Rotas e Jogadores.
+- **Sistema:** Configurações e Dados e diagnóstico.
+- Títulos, botões e dicas passam a usar os nomes novos (por exemplo «Abrir a análise do item», «Abrir as Oportunidades →», «As minhas finanças › Mortes (killboard)»). Os atalhos entre ecrãs continuam a funcionar, porque abrem pelo ecrã e não pelo nome.
+- Traduções em inglês dos nomes novos.
+
+## [0.33.0] — 2026-12-11
+
+### Aplicação — Guia da Ilha
+- **Nova entrada no menu** (Economia › Guia da Ilha): o que fazer na ilha pessoal, com os preços reais.
+- **Definições:** cidade da ilha (bónus), nível (1 a 6), Premium, especialização de agricultura (0 a 100), foco por dia e mercado onde vendes.
+- **Ganhos:** lucro por dia, por semana e por mês, foco usado, capital para começar e quanto custa a ilha até ao nível escolhido.
+- **Plano recomendado para os lotes (layout):**
+  - cada lote vai para o que rende mais agora;
+  - o foco vai para os lotes onde cada ponto rende mais prata;
+  - nenhum produto ocupa mais lotes do que o mercado compra (histórico de vendas) e lotes a perder prata ficam vazios.
+- **Plantação** (quinta e horta, todas as sementes T1–T8): colheita por lote, custo das sementes que não voltam, lucro por dia com e sem foco, foco gasto, prata por ponto de foco, retorno de sementes e procura.
+- **Animais:** ovos e leite (pasto), criação de crias (cavalos, bois, gado) e canil (lobos, javalis, ursos, dragões e os animais das facções). Mostra o tempo até crescer, a comida e o seu custo (escolhe a mais barata; a preferida alimenta o dobro), a hipótese de cria com e sem foco e o capital.
+- **Montarias:** todas as que se fazem com animais da quinta, com a receita, o animal mais barato (comprado ou criado na ilha), os materiais e o lucro.
+- **Níveis e upgrades:** lotes por nível (1 a 16, mais 2 pequenos), preço normal e com o desconto da primeira vez, e em quantos dias o upgrade se paga.
+- **Guia:** vantagens e desvantagens de cada escolha, produção de equipamento na ilha (retorno de recursos com e sem o bónus da cidade) e dicas de layout e de foco.
+- **Dados do jogo, não inventados:** tempos, colheitas, retorno de sementes e crias, foco, nutrição, bónus das cidades, níveis da ilha e receitas das montarias vêm dos ficheiros oficiais do jogo (ao-bin-dumps), confirmados com a wiki. Gerados pela nova ferramenta `tools/generate_farming.ps1` para `farming.json`.
+- **Uma suposição, assinalada:** com Premium a colheita duplica (está na wiki); o guia aplica o mesmo aos ovos e ao leite.
+- 8 testes novos.
+
 ## [0.32.0] — 2026-12-11
 
 ### Aplicação — Flip Caerleon → Black Market

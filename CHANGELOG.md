@@ -5,6 +5,22 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [0.31.0] — 2026-12-12
+
+### Aplicação — vendas por cidade e melhor cidade para vender
+- **Novo cartão «Vendas por cidade»** em Preços e histórico (o ecrã que abre qualquer item, incluindo pela pesquisa Ctrl+K). Para cada cidade e para o Black Market mostra:
+  - unidades vendidas na **última hora, 6 h, 24 h, 7 dias e 30 dias**, e a média por dia;
+  - preço médio das vendas das últimas 24 h;
+  - preço a que se vende lá e de onde vem: ordem de venda atual, venda imediata ao Black Market, ou a média das vendas quando o preço atual é antigo;
+  - prata que fica por unidade depois das taxas (com ou sem Premium, conforme as Configurações), quanto vale o mercado por dia e quando foi a última venda.
+- **Melhor cidade para vender**, em destaque e com a explicação:
+  - escolhe a cidade que paga mais por unidade, mas só entre as que vendem bem (pelo menos 1 por dia e pelo menos 20 % do que se vende na cidade com mais vendas);
+  - assim, uma cidade com preço alto onde quase nada se vende não é recomendada;
+  - diz também onde se vende mais, se for outra cidade.
+- **Origem dos números:** as unidades vêm do histórico do Albion Online Data Project, por hora (1/6/24 h) e por dia (7/30 dias), na qualidade escolhida. Sem histórico, as colunas mostram «—» e o cartão diz o que faltou; nada é inventado.
+- **Pedidos à API:** o histórico horário de todas as cidades vem num só pedido e fica guardado 15 minutos.
+- Textos traduzidos para inglês e 7 testes novos.
+
 ### Aplicação — Economia Pessoal, fase 3: ecrã «Economia Pessoal»
 - **Nova entrada no menu** (Inteligência › Economia Pessoal) com 7 indicadores:
   - total de vendas, total de compras e lucro comercial;

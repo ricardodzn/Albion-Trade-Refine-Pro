@@ -1,0 +1,25 @@
+name: Erro · Bug report
+description: Algo não funciona como devia · Something is not working
+title: "[Erro] "
+labels: ["bug"]
+body:
+  - type: input
+    id: versao
+    attributes:
+      label: Versão da aplicação · App version
+      description: Aparece no topo do menu, por baixo do nome · Shown at the top of the menu, below the name
+      placeholder: "0.34.0"
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que aconteceu · What happened
+      description: Em que ecrã estavas, o que fizeste e o que esperavas · Which screen, what you did and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: registo
+    attributes:
+      label: Registo ou imagem · Log or screenshot (opcional · optional)
+      description: "O registo está em %LocalAppData%\\AlbionTradePro\\logs · The log is in that folder. Vê se não tem dados que não queiras partilhar · Check it has nothing you would rather not share."

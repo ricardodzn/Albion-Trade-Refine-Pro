@@ -5,22 +5,32 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
-### Aplicação — menu reorganizado, sem ecrãs repetidos
-- **Cada assunto tem agora uma só entrada no menu.** Nenhum ecrã foi removido; os que faziam o mesmo passaram a separadores do mesmo sítio.
-- **Visão geral:** Dashboard, **Oportunidades**, Conselheiro, Favoritos e Alertas.
-  - **Oportunidades** junta o antigo «Opportunity Radar» e o «Intelligence Engine», que mostravam as mesmas oportunidades. Separadores: Todas (Radar), Pontuação e explicação, Observações, Risco, Anomalias e Histórico.
-  - **Conselheiro:** Recomendações, Plano de investimento, Simulador e Lucro por hora.
-- **Ganhar prata** (era «Economia»):
-  - **Transporte:** Para Caerleon e Black Market, **Entre quaisquer cidades** (a antiga «Arbitragem», que fazia o mesmo), Em alta, Carga mista e Calculadora.
-  - **Flip e Black Market:** Flip na cidade, **Caerleon → Black Market**, **Black Market: quantidades** (estava no Intelligence Engine) e As minhas ordens. Antes estavam em três sítios.
-  - **Produção** e **Guia da Ilha**, como estavam.
-- **Mercado e finanças** (era «Inteligência»):
-  - **Item:** as três páginas sobre um item ficam juntas — Preços e histórico, **Análise e previsão** (era «Item Intelligence») e Centro de Decisão.
-  - **As minhas finanças:** Resumo do período (era «Economia Pessoal»), Profit Tracker, Compras/vendas e capital, Mortes (killboard) e Histórico de simulações. Antes estavam em duas entradas.
-- **Jogabilidade:** Builds, **Equipamento** (agora com o **Smart Buying**, que estava sozinho numa categoria própria, Comparar tiers e IP, e Base de dados), Rotas e Jogadores.
-- **Sistema:** Configurações e Dados e diagnóstico.
-- Títulos, botões e dicas passam a usar os nomes novos (por exemplo «Abrir a análise do item», «Abrir as Oportunidades →», «As minhas finanças › Mortes (killboard)»). Os atalhos entre ecrãs continuam a funcionar, porque abrem pelo ecrã e não pelo nome.
-- Traduções em inglês dos nomes novos.
+## [0.34.0] — 2026-12-12
+
+### Novo
+- **Em alta** (ecrã inicial): itens que se vendem com lucro, unidades vendidas em 1 h, 6 h e 24 h, tendência, preço a pôr à venda, tempo estimado até vender e lucro por dia.
+- **Flip** num só ecrã: qualquer cidade para qualquer cidade, dentro da mesma cidade ou para o Black Market.
+- **Bónus de refino:** bónus fixos das cidades e os dois bónus diários do jogo, indicados pelo jogador, que contam em todos os cálculos de refinação.
+- Filtros comuns às tabelas de mercado, com seis filtros rápidos.
+- Aviso do Albion Data Client ao abrir, com opção para o ignorar.
+
+### Alterado
+- **Preço de venda realista** em todas as ferramentas: usa as vendas reais hora a hora de todo o catálogo, limita preços absurdos e não se deixa baixar por uma ou duas unidades soltas.
+- Criação, encantamento e refinação mostram, por defeito, só itens com vendas nos últimos 3 dias.
+- Plano de investimento: pede a análise e o histórico de que precisa ao abrir. Lucro por hora respeita o capital disponível.
+- Favoritos, ordens e alertas só contam preços das últimas 24 horas.
+- Um só tema, azul-noite com dourado, sem animações. Menu reorganizado, com uma entrada por assunto.
+- Centro de Decisão e avisos: em vez de transportes entre cidades, só Caerleon → Black Market.
+
+### Corrigido
+- O painel das contas, na Criação e no Encantar, empurrava a tabela para fora do ecrã.
+- Um pedido de «abranda» da API passa a travar todos os pedidos, em vez de alguns falharem.
+- Números com vírgula ao lado de outros com espaço nas mesmas tabelas.
+- Tradução para inglês que não chegava a todos os textos.
+- A página pública ficava sem o `SHA256SUMS.txt` de algumas versões.
+
+### Removido
+- Dashboard, Opportunity Radar, Anomalias, Transporte, Arbitragem, Carga mista, Profit Tracker, Economia Pessoal, Intelligence Engine, Item Intelligence, Smart Buying, Builds, Equipamento, Jogadores, Guia da Ilha, Recomendações e Simulador. Os registos existentes continuam na base de dados.
 
 ## [0.33.0] — 2026-12-11
 

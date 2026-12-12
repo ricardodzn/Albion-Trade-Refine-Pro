@@ -1,0 +1,12 @@
+name: Sugestão · Suggestion
+description: Uma ideia para melhorar a aplicação · An idea to improve the app
+title: "[Sugestão] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: A tua ideia · Your idea
+      description: O que gostavas de ver e em que te ajudava · What you would like to see and how it would help you
+    validations:
+      required: true

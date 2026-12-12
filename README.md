@@ -1,128 +1,188 @@
 <div align="center">
 
-<img src="docs/imagens/logo.png" width="104" alt="Albion Trade & Refine Pro" />
+<img src="docs/imagens/logo.png" width="96" alt="Logótipo do Albion Trade & Refine Pro" />
 
 # Albion Trade & Refine Pro
 
-Ferramenta de análise de mercado para **Albion Online** (servidor Europa).<br>
-Identifica as operações mais rentáveis — transporte, Black Market, refinação, criação, flip e encantamento — com preços reais e lucro líquido calculado.
+**Sabe o que comprar, onde vender e a que preço.**<br>
+Análise de mercado para Albion Online (servidor Europa), com base no que se vende mesmo.
 
-[![Última versão](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=vers%C3%A3o&color=c9a45c)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
-[![Downloads dos instaladores](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-relat%C3%B3rio-394EFF?logo=virustotal&logoColor=white)](#segurança-e-privacidade)
-![Plataforma](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
-![Idiomas](https://img.shields.io/badge/idiomas-PT%20%7C%20EN-555)
+[![Versão](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=vers%C3%A3o&color=E8B84A&labelColor=121722)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600&labelColor=121722)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
+![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?labelColor=121722)
+![Gratuito](https://img.shields.io/badge/pre%C3%A7o-gratuito-3FCF7F?labelColor=121722)
 
-**[Transferir a versão mais recente](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)** · [Funcionalidades](#funcionalidades) · [Instalação](#instalação) · [Segurança](#segurança-e-privacidade) · [Changelog](CHANGELOG.md) · [English](#english)
+### [⬇ Descarregar para Windows](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
 
-<img src="docs/imagens/dashboard.png" width="900" alt="Dashboard do Albion Trade & Refine Pro" />
+[Funcionalidades](#funcionalidades) · [Instalação](#instalação) · [Como funcionam os preços](#como-funcionam-os-preços) · [Segurança](#segurança-e-privacidade) · [Perguntas frequentes](#perguntas-frequentes) · [**English**](README.en.md)
+
+<br>
+
+<img src="docs/imagens/em-alta.png" width="920" alt="Ecrã «Em alta»: itens mais vendidos com lucro, preço a pôr à venda e quantidades vendidas em 1, 6 e 24 horas" />
 
 </div>
 
-## Visão geral
+<br>
 
-O Albion Trade & Refine Pro cruza os preços de todos os mercados do servidor Europa e calcula, para cada operação possível, o **lucro líquido real**: impostos, taxas de ordem, taxa da estação, taxa de retorno de recursos e foco incluídos.
+## Porquê usar
 
-Princípios do projeto:
+A ordem mais barata do mercado não é o preço a que se vende. Pode ser uma ordem absurda que ninguém compra, ou uma única unidade que desaparece em minutos.
 
-- **Dados reais.** Os preços vêm do [Albion Online Data Project](https://www.albion-online-data.com/) (API e feed em tempo real). Cada valor indica a cidade, a hora e a origem. Os preços antigos ficam assinalados e os que faltam aparecem como «sem dados», nunca estimados.
-- **Proteção contra preços falsos.** As ordens isca e os preços implausíveis são detetados e marcados como **NÃO COMPRAR**.
-- **Decisões explicadas.** Cada recomendação mostra a pontuação, o risco, a qualidade dos dados e o motivo da escolha.
+Esta aplicação cruza os preços de **sete cidades e do Black Market** com as **vendas reais das últimas horas**. O resultado é o preço a que consegues mesmo vender e o lucro que sobra depois de impostos, taxas, estação e retorno de recursos.
 
 ## Funcionalidades
 
-| Módulo | Descrição |
-|---|---|
-| **Opportunity Radar** | Todas as oportunidades numa única tabela: transporte entre cidades, Black Market, refinação, criação, flip e encantamento. Filtros por lucro, ROI, investimento, liquidez, tier, encantamento e cidade. |
-| **Best Next Move** | A melhor operação do momento, com pontuação de 0 a 100, classe de risco, qualidade dos dados e justificação. |
-| **Transporte e Black Market** | Rotas para Caerleon e Black Market com a quantidade disponível, o peso, a capacidade da montada, os custos de viagem e a carga mista otimizada. |
-| **Refinação, criação e encantamento** | Receitas oficiais do jogo, com e sem foco, taxa de retorno por cidade, taxa da estação e comparação entre fabricar e comprar feito. |
-| **Preços, histórico e previsão** | Comparador entre cidades, gráficos, liquidez, volatilidade e previsão a 24 h, 3 e 7 dias com base no histórico real. |
-| **Builds e Item Power** | Build Optimizer (máximo de IP ao menor custo), Smart Buying (custo por IP) e leitura da Destiny Board por OCR local. |
-| **Profit Tracker** | Registo de compras e vendas, lucro realizado, ROI e capital investido, com gráficos. |
-| **Alertas** | Alertas de preço, ROI, arbitragem, refinação e anomalias, no ecrã e, opcionalmente, no Discord. |
-| **Idiomas** | Interface em português e inglês (*Configurações › Aparência*). Em inglês, os itens usam os nomes oficiais do jogo. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Em alta
+Os itens que se estão a vender com lucro: unidades vendidas em 1 h, 6 h e 24 h, tendência, preço a pôr à venda e tempo estimado até vender.
+
+</td>
+<td width="50%" valign="top">
+
+### Flip
+Escolhe onde compras e onde vendes: entre cidades, dentro da mesma cidade ou para o Black Market. Tudo num só ecrã.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Bónus de refino
+Onde refinar cada recurso, quanto material volta e o que compensa hoje, já com os bónus diários do jogo, que indicas uma vez por dia.
+
+</td>
+<td valign="top">
+
+### Produção
+Refinação, criação de equipamento e encantamento com as receitas oficiais do jogo, com e sem foco, e a comparação entre fabricar e comprar feito.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Item
+Preços em todas as cidades, gráficos, vendas por cidade e o Centro de Decisão, que compara todas as formas de ganhar prata com um item.
+
+</td>
+<td valign="top">
+
+### Ordens e alertas
+Segue as tuas ordens e avisa-te quando alguém te passa à frente. Alertas de preço no ecrã e, se quiseres, no Discord.
+
+</td>
+</tr>
+</table>
+
+**E ainda:** plano de investimento para o teu capital, lucro por hora do teu tempo, rotas entre zonas, Estradas de Avalon e favoritos. Interface em português e inglês.
 
 <details>
-<summary><b>Capturas de ecrã</b></summary>
+<summary><b>Ver mais imagens</b></summary>
 <br>
 
-**Opportunity Radar**
-<img src="docs/imagens/opportunity-radar.png" alt="Opportunity Radar" />
+**Flip: de Caerleon para o Black Market**
+<img src="docs/imagens/flip.png" alt="Ecrã de flip com a escolha das cidades e os filtros" />
 
-**Refinação**
-<img src="docs/imagens/refinacao.png" alt="Refinação" />
+**Bónus de refino**
+<img src="docs/imagens/bonus-refino.png" alt="Ecrã dos bónus de refinação por cidade e bónus diários" />
 
-**Transporte para Caerleon e Black Market**
-<img src="docs/imagens/transporte.png" alt="Transporte" />
+**Criação de equipamento**
+<img src="docs/imagens/criacao.png" alt="Ecrã de criação com as contas de um item" />
 
 </details>
 
 ## Instalação
 
-1. Transferir **`AlbionTradeRefinePro-win-Setup.exe`** a partir da [versão mais recente](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest).
-2. Executar o instalador. A instalação é feita por utilizador, sem privilégios de administrador, e cria atalhos no Ambiente de Trabalho e no menu Iniciar.
-3. As versões seguintes são instaladas **automaticamente**, com os dados preservados.
+1. Descarrega o **`AlbionTradeRefinePro-win-Setup.exe`** da [versão mais recente](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest).
+2. Abre-o. Instala-se só para o teu utilizador, sem pedir privilégios de administrador.
+3. As versões seguintes chegam sozinhas, e os teus dados mantêm-se.
 
-| Ficheiro | Utilização |
+> [!NOTE]
+> O instalador ainda não tem assinatura digital paga, por isso o Windows pode mostrar o aviso do SmartScreen. Para continuar, escolhe **Mais informações › Executar mesmo assim**. Podes confirmar o ficheiro com as [somas SHA-256](#confirmar-o-ficheiro).
+
+| Ficheiro | Para quê |
 |---|---|
-| `AlbionTradeRefinePro-win-Setup.exe` | Instalador recomendado, com atualizações automáticas |
+| `AlbionTradeRefinePro-win-Setup.exe` | **Recomendado.** Instala e atualiza-se sozinho |
 | `AlbionTradeRefinePro-win-Portable.zip` | Versão portátil, sem instalação |
-| `SHA256SUMS.txt` | Somas de verificação SHA-256 de todos os ficheiros |
+| `SHA256SUMS.txt` | Somas SHA-256 de todos os ficheiros |
 
-O botão **downloads** no topo conta os downloads do instalador e da versão portátil em todos os Releases, atualizado de 6 em 6 horas. As verificações automáticas de atualização da aplicação não entram nessa contagem.
+**Requisitos:** Windows 10 ou 11 de 64 bits, ligação à Internet e cerca de 350 MB de espaço. O .NET já vem incluído.
 
-> **Aviso do Windows SmartScreen:** o instalador ainda não tem assinatura digital comercial, pelo que o Windows pode mostrar um aviso nas primeiras transferências. Para continuar, escolher **Mais informações › Executar mesmo assim**. A integridade do ficheiro pode ser confirmada pelo SHA-256 e pelo VirusTotal (ver abaixo).
+## Como funcionam os preços
 
-### Requisitos do sistema
+Os preços vêm do [Albion Online Data Project](https://www.albion-online-data.com/). São enviados por jogadores que têm o **Albion Data Client** ligado enquanto jogam, e chegam à aplicação em segundos.
 
-| | |
-|---|---|
-| Sistema operativo | Windows 10 ou Windows 11 (64 bits) |
-| Espaço em disco | cerca de 350 MB para a aplicação, mais os dados locais (preços, ícones e cópias de segurança), que crescem com a utilização |
-| Ligação à Internet | necessária para os preços de mercado |
-| .NET | não é necessário instalar (incluído na aplicação) |
+- **Cada preço mostra há quanto tempo foi visto.** Verde é recente, vermelho é antigo.
+- **O que não se sabe aparece como «—».** A aplicação não inventa valores para tapar falhas.
+- **Preços implausíveis são assinalados** ou escondidos, e as sugestões de venda ficam perto do que se tem vendido.
 
-**Recomendado:** o [Albion Data Client](https://www.albion-online-data.com/), que envia em segundos os mercados que abre no jogo.
+> [!TIP]
+> Algumas cidades têm poucos jogadores a enviar preços. Com o [Albion Data Client](https://europe.albion-online-data.com/client) ligado, os itens que abres no mercado do jogo atualizam-se logo, para ti e para todos.
 
 ## Segurança e privacidade
 
-- **VirusTotal:** o [relatório do instalador v0.29.1](https://www.virustotal.com/gui/file/d550f18b526d05cc856dac85d1bf9fa566ffa11a04e0b9bac9cebc1dea1bfde5) indica **64 de 65 motores sem deteção**, incluindo Microsoft Defender, Kaspersky, BitDefender, ESET, Avast e Malwarebytes. O único alerta é heurístico (Trapmine, «Suspicious.low.ml.score»): uma classificação por aprendizagem automática comum em executáveis recentes sem assinatura, e não a identificação de malware.
-- **Verificação de integridade:** cada versão publica o ficheiro `SHA256SUMS.txt`. Para confirmar no PowerShell:
-  ```powershell
-  Get-FileHash .\AlbionTradeRefinePro-win-Setup.exe
-  ```
-- **Compilação verificada:** cada versão é compilada automaticamente, só é publicada depois de passar todos os testes e inclui as somas SHA-256 de todos os ficheiros.
-- **Sem interferência com o jogo:** a aplicação não lê memória, não injeta código e não interceta tráfego de rede. Usa apenas dados públicos.
-- **Dados locais:** toda a informação fica em `%LocalAppData%\AlbionTradePro`. Não há contas nem telemetria. As únicas ligações externas são às fontes de preços, às APIs oficiais de ícones e killboard, ao GitHub (atualizações) e ao Discord, este último apenas se os alertas estiverem ativos.
+- **Não toca no jogo.** Não lê a memória, não injeta código, não automatiza ações e não interceta tráfego de rede.
+- **Sem contas nem telemetria.** Os teus dados ficam no teu PC, em `%LocalAppData%\AlbionTradePro`.
+- **Ligações à Internet:** só às fontes de preços, aos ícones oficiais do jogo, ao GitHub para as atualizações e ao Discord, este último apenas se o configurares.
+- **Cada versão passa por testes automáticos** antes de ser publicada.
+- **VirusTotal:** o [relatório da versão 0.29.1](https://www.virustotal.com/gui/file/d550f18b526d05cc856dac85d1bf9fa566ffa11a04e0b9bac9cebc1dea1bfde5) indica 64 de 65 motores sem deteção. O único alerta é heurístico (Trapmine), comum em programas recentes sem assinatura.
+
+### Confirmar o ficheiro
+
+No PowerShell, na pasta onde o descarregaste. O resultado tem de ser igual ao do `SHA256SUMS.txt`:
+
+```powershell
+Get-FileHash .\AlbionTradeRefinePro-win-Setup.exe
+```
 
 ## Perguntas frequentes
 
-**A utilização é permitida pelo Albion Online?**
-A aplicação não automatiza ações nem interage com o cliente do jogo; limita-se a analisar preços públicos de mercado.
+<details>
+<summary><b>É permitido pelo Albion Online?</b></summary>
+<br>
+A aplicação não interage com o cliente do jogo nem automatiza nada: limita-se a analisar preços de mercado públicos. É um projeto independente, sem aprovação oficial da Sandbox Interactive.
+</details>
 
-**Qual é a precisão dos preços?**
-Os preços são enviados pelos jogadores que usam o Albion Data Client. Itens pouco negociados podem estar desatualizados; a aplicação indica sempre a idade de cada preço e não preenche lacunas com estimativas.
+<details>
+<summary><b>O lucro mostrado é garantido?</b></summary>
+<br>
+Não. É calculado com os preços e as vendas conhecidos naquele momento, e o mercado muda. Confirma o preço no jogo antes de comprares, sobretudo se ele tiver algumas horas.
+</details>
 
-**São suportados os servidores Americas e Asia?**
-Nesta versão, apenas o servidor Europa.
+<details>
+<summary><b>Porque é que alguns preços são antigos?</b></summary>
+<br>
+Porque nenhum jogador com o Albion Data Client abriu esse item nesse mercado há algum tempo. Com ele ligado, podes ser tu a atualizá-lo.
+</details>
 
-**O código-fonte está disponível?**
-Não. Este repositório distribui apenas os instaladores, as notas de cada versão e o [changelog](CHANGELOG.md).
+<details>
+<summary><b>Funciona nos servidores Americas e Asia?</b></summary>
+<br>
+Para já, só no servidor Europa.
+</details>
 
-**Como desinstalar?**
-Em *Definições do Windows › Aplicações*, como qualquer outro programa.
+<details>
+<summary><b>O código-fonte está disponível?</b></summary>
+<br>
+Não. Este repositório tem os instaladores, as notas de cada versão e o registo de alterações.
+</details>
 
-## Suporte
+<details>
+<summary><b>Como desinstalo?</b></summary>
+<br>
+Em Definições do Windows › Aplicações, como qualquer outro programa.
+</details>
 
-Erros e sugestões podem ser comunicados em [Issues](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/issues). Indique a versão da aplicação (visível no canto inferior esquerdo) e, se possível, o registo em `%LocalAppData%\AlbionTradePro\logs`.
+## Ajuda
 
-## English
-
-**Albion Trade & Refine Pro** is a free Windows application for **Albion Online** (Europe server) that identifies the most profitable trades — city-to-city transport, Black Market, refining, crafting, flipping and enchanting — using real market data from the Albion Online Data Project, with taxes, fees and return rates included. It also provides an Item Power build optimizer, price history and forecasts, a profit tracker and alerts. The interface is available in **English and Portuguese** (Settings › Appearance › Language), with official English item names.
-
-[Download the latest release](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/issues)
+Encontraste um erro ou tens uma ideia? [Abre uma Issue](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/issues/new/choose). As novidades de cada versão estão no [registo de alterações](CHANGELOG.md).
 
 ---
 
-<sub>Projeto independente, sem qualquer ligação à Sandbox Interactive GmbH. Albion Online é uma marca da Sandbox Interactive GmbH.</sub>
+<div align="center">
+<sub>Projeto independente, sem ligação à Sandbox Interactive GmbH. Albion Online é uma marca da Sandbox Interactive GmbH.<br>
+Dados de mercado: <a href="https://www.albion-online-data.com/">Albion Online Data Project</a>.</sub>
+</div>

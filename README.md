@@ -56,8 +56,22 @@ Onde refinar cada recurso, quanto material volta e o que compensa hoje, já com 
 </td>
 <td valign="top">
 
-### Produção
-Refinação, criação de equipamento e encantamento com as receitas oficiais do jogo, com e sem foco, e a comparação entre fabricar e comprar feito.
+### Plano de refino
+Dizes o que queres refinar e quantas unidades: vês o que comprar e onde, onde refinar, onde vender, que montaria levar e a confiança nas contas, já com a tua especialização.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### Criar e encantar
+Criação com os bónus das cidades e do dia, os diários de trabalhador e a tua especialização. Compara criar já encantado com criar o .0 e encantar.
+
+</td>
+<td valign="top">
+
+### Foco do dia
+Onde o teu foco rende mais hoje, entre tudo o que se refina e cria, com as quantidades que o mercado escoa.
 
 </td>
 </tr>
@@ -77,11 +91,17 @@ Segue as tuas ordens e avisa-te quando alguém te passa à frente. Alertas de pr
 </tr>
 </table>
 
-**E ainda:** plano de investimento para o teu capital, lucro por hora do teu tempo, rotas entre zonas, Estradas de Avalon e favoritos. Interface em português e inglês.
+**E ainda:** lista de compras por cidade com o peso e a montaria, escolha do servidor (Europa, Américas ou Ásia), plano de investimento para o teu capital, lucro por hora do teu tempo, rotas entre zonas, Estradas de Avalon e favoritos. Interface em português e inglês.
 
 <details>
 <summary><b>Ver mais imagens</b></summary>
 <br>
+
+**Plano de refino**
+<img src="docs/imagens/plano-refino.png" alt="Plano de refino: material a comprar, cidades, lucro e confiança" />
+
+**Foco do dia**
+<img src="docs/imagens/foco-do-dia.png" alt="Foco do dia: onde o foco rende mais entre refinar e criar" />
 
 **Flip: de Caerleon para o Black Market**
 <img src="docs/imagens/flip.png" alt="Ecrã de flip com a escolha das cidades e os filtros" />

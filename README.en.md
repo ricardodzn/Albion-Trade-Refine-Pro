@@ -37,15 +37,23 @@ This app combines prices from **seven cities and the Black Market** with **real 
 | **Trending** | Items selling at a profit: units sold in 1 h, 6 h and 24 h, trend, the price to list at and estimated time to sell |
 | **Flip** | Choose where you buy and where you sell: between cities, within one city or to the Black Market |
 | **Refining bonuses** | Where to refine each resource, how much returns and what is worth it today, including the game's daily bonuses (you set them once a day) |
-| **Production** | Refining, gear crafting and enchanting with official recipes, with and without focus |
+| **Refining plan** | Say what you want to refine and how many: see what to buy and where, where to refine and sell, which mount to take and how much to trust the numbers, with your specialization |
+| **Craft and enchant** | Crafting with city and daily bonuses, labourer journals and your specialization; compares crafting enchanted with crafting the .0 and enchanting it |
+| **Focus of the day** | Where your focus pays most today across everything that can be refined or crafted |
 | **Item** | Prices in every city, charts, sales by city and a side-by-side comparison of every way to profit from an item |
 | **Orders and alerts** | Tracks your orders and tells you when someone undercuts you. Price alerts on screen and, optionally, on Discord |
 
-**Also:** an investment plan for your capital, profit per hour of your time, zone routes, Roads of Avalon and favourites. Available in English and Portuguese.
+**Also:** a shopping list by city with weight and mount, server choice (Europe, Americas or Asia), an investment plan for your capital, profit per hour of your time, zone routes, Roads of Avalon and favourites. Available in English and Portuguese.
 
 <details>
 <summary><b>More screenshots</b></summary>
 <br>
+
+**Refining plan**
+<img src="docs/imagens/plano-refino-en.png" alt="Refining plan: materials to buy, cities, profit and confidence" />
+
+**Focus of the day**
+<img src="docs/imagens/foco-do-dia-en.png" alt="Focus of the day: where focus pays most across refining and crafting" />
 
 **Flip: Caerleon to the Black Market**
 <img src="docs/imagens/flip-en.png" alt="Flip screen with city selection and filters" />

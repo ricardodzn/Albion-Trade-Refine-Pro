@@ -5,6 +5,32 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [0.35.0] — 2026-12-13
+
+### Novo
+- **Plano de refino:** material a comprar (já com o retorno da estação), cidade de compra, de refino e de venda, foco, montaria, percursos e confiança de 0 a 100.
+- **Oportunidades de refino** para todos os produtos refináveis, pedra encantada incluída.
+- **Especialização** de refinação e de criação do Quadro do Destino, à mão ou lida de prints (OCR local), usada em todos os cálculos com foco.
+- **Bónus de criação** por cidade e bónus diários de criação, aplicados sozinhos na Criação.
+- **Diários de trabalhador** na Criação, com opção de os contar no lucro.
+- **Foco do dia:** onde o foco rende mais hoje, entre refinar e criar.
+- **Lista de compras** por cidade, com custo, peso e montaria, a partir do Plano de refino, da Criação e do Flip.
+- Comparação entre criar já encantado e criar o .0 e encantar.
+- Flip: quantidade máxima com lucro e preço a que o lucro acaba.
+- Escolha do servidor: Europa, Américas ou Ásia, cada um com a sua base de preços.
+
+### Alterado
+- As análises em segundo plano só correm quando um ecrã as usa ou há alertas inteligentes ligados.
+- Os relógios de cada ecrã param com o ecrã fechado; caches de ícones e traduções mais pequenas.
+- As Configurações gravam depois de uma pausa na escrita.
+- Criação e Encantar usam preços até 24 h por defeito.
+- Menu: «Refino» e «Criar e encantar» em vez de «Produção».
+
+### Corrigido
+- «Só com vendas» escondia quase tudo enquanto as vendas ainda estavam a chegar.
+- O monitor de mercado deixava de aceitar preços novos ao chegar às 5 000 linhas.
+- Avisos de compilação (SQL e nulabilidade).
+
 ## [0.34.0] — 2026-12-12
 
 ### Novo

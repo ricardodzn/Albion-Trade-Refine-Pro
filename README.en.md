@@ -5,12 +5,12 @@
 # Albion Trade & Refine Pro
 
 **Know what to buy, where to sell it and at what price.**<br>
-Market analysis for Albion Online (Europe server), based on what actually sells.
+Market analysis for Albion Online (Europe, Americas and Asia servers), based on what actually sells.
 
-[![Version](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=version&color=E8B84A&labelColor=121722)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
-[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600&labelColor=121722)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?labelColor=121722)
-![Free](https://img.shields.io/badge/price-free-3FCF7F?labelColor=121722)
+[![Version](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=version&color=E3A942&labelColor=0D0E11)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600&labelColor=0D0E11)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?labelColor=0D0E11)
+![Free](https://img.shields.io/badge/price-free-3FCF7F?labelColor=0D0E11)
 
 ### [⬇ Download for Windows](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
 
@@ -34,12 +34,14 @@ This app combines prices from **seven cities and the Black Market** with **real 
 
 | | |
 |---|---|
-| **Trending** | Items selling at a profit: units sold in 1 h, 6 h and 24 h, trend, the price to list at and estimated time to sell |
+| **Dashboard** | Your day at a glance on startup: best opportunity, best refining, what your focus earns, market status, your orders, purchases, alerts and your island. Each number opens its tool |
+| **Island** | Enter your level, city, capital, focus and time and press **ANALYZE ISLAND**: what to build, what to produce on each plot, when to collect, how much to buy and sell and the net profit to expect, with three strategies, a forecast and «what if» scenarios |
+| **Trending** | Items selling at a profit: units sold in 1 h, 6 h and 24 h (in real time), the last sale, trend, the price to list at and estimated time to sell |
 | **Flip** | Choose where you buy and where you sell: between cities, within one city or to the Black Market |
 | **Refining bonuses** | Where to refine each resource, how much returns and what is worth it today, including the game's daily bonuses (you set them once a day) |
 | **Refining plan** | Say what you want to refine and how many: see what to buy and where, where to refine and sell, which mount to take and how much to trust the numbers, with your specialization |
-| **Craft and enchant** | Crafting with city and daily bonuses, labourer journals and your specialization; compares crafting enchanted with crafting the .0 and enchanting it |
-| **Focus of the day** | Where your focus pays most today across everything that can be refined or crafted |
+| **Craft and enchant** | Crafting with city and daily bonuses, labourer journals, your specialization and the expected quality of each piece; compares crafting enchanted with crafting the .0 and enchanting it |
+| **Focus of the day** | Where your focus pays most today across everything that can be refined, crafted or grown on your island |
 | **Item** | Prices in every city, charts, sales by city and a side-by-side comparison of every way to profit from an item |
 | **Orders and alerts** | Tracks your orders and tells you when someone undercuts you. Price alerts on screen and, optionally, on Discord |
 
@@ -49,13 +51,19 @@ This app combines prices from **seven cities and the Black Market** with **real 
 <summary><b>More screenshots</b></summary>
 <br>
 
+**Dashboard**
+<img src="docs/imagens/painel-en.png" alt="Dashboard: best opportunity, refining, focus of the day, market status and your things" />
+
+**Island**
+<img src="docs/imagens/ilha-en.png" alt="Island: best combination, strategies and what to do on each plot" />
+
 **Refining plan**
 <img src="docs/imagens/plano-refino-en.png" alt="Refining plan: materials to buy, cities, profit and confidence" />
 
 **Focus of the day**
 <img src="docs/imagens/foco-do-dia-en.png" alt="Focus of the day: where focus pays most across refining and crafting" />
 
-**Flip: Caerleon to the Black Market**
+**Flip: Fort Sterling to the Black Market**
 <img src="docs/imagens/flip-en.png" alt="Flip screen with city selection and filters" />
 
 **Refining bonuses**
@@ -112,7 +120,7 @@ No. It is calculated from the prices and sales known at that moment, and markets
 <details>
 <summary><b>Does it work on the Americas and Asia servers?</b></summary>
 <br>
-Only the Europe server for now.
+Yes. Pick the server in Settings: each one keeps its own prices, stored separately. The change applies after restarting the app.
 </details>
 
 <details>

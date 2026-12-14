@@ -5,6 +5,31 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [1.0.0] — 2026-12-14
+
+### Novo
+- **Ilha** (Produção › Ilha): o que construir, produzir e vender na ilha pessoal para o maior lucro líquido, com os preços reais, o capital, o foco e o tempo do jogador.
+  - **ANALISAR ILHA:** melhor combinação para 7 objetivos e estratégias conservadora, equilibrada e agressiva; o que fazer em cada lote, quando recolher, quanto comprar e vender por ciclo, custos únicos e por dia, lucro por semana, mês e ano em ciclos reais, ROI, dias até recuperar o investimento, riscos e previsão de 90 dias.
+  - **Atividades:** quinta, horta, ovos e leite, criação no pasto e no canil, casas com trabalhadores de recolha, pontuadas por lucro, liquidez, capital, risco, trabalho e foco; montarias com as três formas de as obter; **cozinha e poções** com os produtos da ilha (cozinhar vs vender em bruto).
+  - **Cenários** «e se…» guardados e comparados; **Foco** repartido entre a ilha, refinar e criar.
+  - Tier máximo de cultivo e de criação, transporte com rota segura e montaria, opção de vender na melhor cidade.
+- **Painel** (ecrã inicial): melhor oportunidade, melhor refino, lucro do Foco do dia, estado do mercado, atividade por minuto, ordens, lista de compras, alertas, capital e a tua ilha, cada um com ligação à ferramenta.
+- **Qualidade ao criar:** o equipamento conta com a qualidade esperada (68,9 % Normal, 25 % Bom, 5 % Notável, 1 % Excelente, 0,1 % Obra-prima) e os preços de cada qualidade, na Criação, no Foco do dia e no Painel. Opção «Contar qualidade».
+- **Vendas em tempo real:** o histórico hora a hora chega pelo NATS em segundos; nova coluna «Última venda».
+- Foco do dia com a opção «Ilha».
+
+### Alterado
+- **Redesign completo:** tema carvão e âmbar, ícone e marca novos, menu por áreas (Visão geral, Mercado, Produção, Logística, Gestão, Sistema) recolhível, caminho «onde estou» e contadores no menu.
+- Animações curtas, com a opção «Animações suaves» nas Configurações (desligam-se também com a definição do Windows).
+- Vendas pedidas à API de 10 em 10 minutos (eram 30) e preços de 3 em 3 minutos em instalações novas (eram 5).
+- Em alta e Flip: vendas de 1 h · 6 h · 24 h e a última venda numa só coluna, tendência com o tempo até vender, lucro por dia com o que as ordens permitem agora, botões em ícone; a tabela cabe a 1500×900.
+- As minhas ordens, Simulador manual, Plano de investimento, Criação e Centro de Decisão ajustados para não cortarem colunas.
+
+### Corrigido
+- Colunas de vendas vazias em muitos itens: passam a mostrar sempre o número registado e avisam quando a API vem atrasada.
+- Textos das Configurações que ainda falavam em «builds».
+- Diagnóstico: «próxima volta em 90 s ago» em inglês.
+
 ## [0.35.0] — 2026-12-13
 
 ### Novo
@@ -24,7 +49,7 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 - Os relógios de cada ecrã param com o ecrã fechado; caches de ícones e traduções mais pequenas.
 - As Configurações gravam depois de uma pausa na escrita.
 - Criação e Encantar usam preços até 24 h por defeito.
-- Menu: «Refino» e «Criar e encantar» em vez de «Produção».
+- Menu: a entrada «Produção» (grupo Produção) deu lugar a «Refino» e «Criar e encantar»; entraram também «Foco do dia» e «Lista de compras».
 
 ### Corrigido
 - «Só com vendas» escondia quase tudo enquanto as vendas ainda estavam a chegar.

@@ -5,12 +5,12 @@
 # Albion Trade & Refine Pro
 
 **Sabe o que comprar, onde vender e a que preço.**<br>
-Análise de mercado para Albion Online (servidor Europa), com base no que se vende mesmo.
+Análise de mercado para Albion Online (servidores Europa, Américas e Ásia), com base no que se vende mesmo.
 
-[![Versão](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=vers%C3%A3o&color=E8B84A&labelColor=121722)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
-[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600&labelColor=121722)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
-![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?labelColor=121722)
-![Gratuito](https://img.shields.io/badge/pre%C3%A7o-gratuito-3FCF7F?labelColor=121722)
+[![Versão](https://img.shields.io/github/v/release/ricardodzn/Albion-Trade-Refine-Pro?label=vers%C3%A3o&color=E3A942&labelColor=0D0E11)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
+[![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fricardodzn%2FAlbion-Trade-Refine-Pro%2Fmain%2Fbadges%2Fdownloads.json&cacheSeconds=3600&labelColor=0D0E11)](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases)
+![Windows 10 e 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?labelColor=0D0E11)
+![Gratuito](https://img.shields.io/badge/pre%C3%A7o-gratuito-3FCF7F?labelColor=0D0E11)
 
 ### [⬇ Descarregar para Windows](https://github.com/ricardodzn/Albion-Trade-Refine-Pro/releases/latest)
 
@@ -36,8 +36,22 @@ Esta aplicação cruza os preços de **sete cidades e do Black Market** com as *
 <tr>
 <td width="50%" valign="top">
 
+### Painel
+O resumo do dia logo ao abrir: a melhor oportunidade, o melhor refino, quanto rende o teu foco, o estado do mercado, as tuas ordens, compras, alertas e a tua ilha. Cada número abre a ferramenta respetiva.
+
+</td>
+<td width="50%" valign="top">
+
+### Ilha
+Indicas o nível, a cidade, o capital, o foco e o tempo e carregas em **ANALISAR ILHA**: o que construir, o que produzir em cada lote, quando recolher, quanto comprar e vender e o lucro líquido esperado, com três estratégias, previsão e cenários «e se…».
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Em alta
-Os itens que se estão a vender com lucro: unidades vendidas em 1 h, 6 h e 24 h, tendência, preço a pôr à venda e tempo estimado até vender.
+Os itens que se estão a vender com lucro: unidades vendidas em 1 h, 6 h e 24 h (em tempo real), a última venda, tendência, preço a pôr à venda e tempo estimado até vender.
 
 </td>
 <td width="50%" valign="top">
@@ -65,13 +79,13 @@ Dizes o que queres refinar e quantas unidades: vês o que comprar e onde, onde r
 <td valign="top">
 
 ### Criar e encantar
-Criação com os bónus das cidades e do dia, os diários de trabalhador e a tua especialização. Compara criar já encantado com criar o .0 e encantar.
+Criação com os bónus das cidades e do dia, os diários de trabalhador, a tua especialização e a qualidade esperada de cada peça. Compara criar já encantado com criar o .0 e encantar.
 
 </td>
 <td valign="top">
 
 ### Foco do dia
-Onde o teu foco rende mais hoje, entre tudo o que se refina e cria, com as quantidades que o mercado escoa.
+Onde o teu foco rende mais hoje, entre tudo o que se refina, cria e cultiva na ilha, com as quantidades que o mercado escoa.
 
 </td>
 </tr>
@@ -97,13 +111,19 @@ Segue as tuas ordens e avisa-te quando alguém te passa à frente. Alertas de pr
 <summary><b>Ver mais imagens</b></summary>
 <br>
 
+**Painel**
+<img src="docs/imagens/painel.png" alt="Painel: melhor oportunidade, refino, foco do dia, estado do mercado e as tuas coisas" />
+
+**Ilha**
+<img src="docs/imagens/ilha.png" alt="Ilha: melhor combinação, estratégias e o que fazer em cada lote" />
+
 **Plano de refino**
 <img src="docs/imagens/plano-refino.png" alt="Plano de refino: material a comprar, cidades, lucro e confiança" />
 
 **Foco do dia**
 <img src="docs/imagens/foco-do-dia.png" alt="Foco do dia: onde o foco rende mais entre refinar e criar" />
 
-**Flip: de Caerleon para o Black Market**
+**Flip: de Fort Sterling para o Black Market**
 <img src="docs/imagens/flip.png" alt="Ecrã de flip com a escolha das cidades e os filtros" />
 
 **Bónus de refino**
@@ -179,9 +199,9 @@ Porque nenhum jogador com o Albion Data Client abriu esse item nesse mercado há
 </details>
 
 <details>
-<summary><b>Funciona nos servidores Americas e Asia?</b></summary>
+<summary><b>Funciona nos servidores Américas e Ásia?</b></summary>
 <br>
-Para já, só no servidor Europa.
+Sim. Escolhe o servidor nas Configurações: cada um tem os seus preços, guardados à parte. A mudança aplica-se ao reiniciar a aplicação.
 </details>
 
 <details>

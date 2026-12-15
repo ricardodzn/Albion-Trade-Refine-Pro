@@ -36,6 +36,20 @@ Esta aplicação cruza os preços de **sete cidades e do Black Market** com as *
 <tr>
 <td width="50%" valign="top">
 
+### Inteligência económica
+Diz quanto tens e o tempo e o foco de que dispões: o **Capital** compara flip, Black Market, transporte, refinar, criar, encantar, a ilha e o foco com a mesma régua e diz onde pôr a prata, com o porquê de cada escolha. O **Assistente** responde a perguntas como «tenho 5 milhões, onde invisto?» com as contas à vista, sem IA.
+
+</td>
+<td width="50%" valign="top">
+
+### Património, mercado e cadeia de produção
+O teu capital, stock e vendas, com lucro realizado e estimado separados; as melhores oportunidades e tendências de preço; e, para cada produto, o que rende mais entre comprar feito, comprar os refinados, refinar tu próprio ou criar o .0 e encantar. Cada oportunidade passa para a simulação de ordens, o Património ou a Lista de compras num clique.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Painel
 O resumo do dia logo ao abrir: a melhor oportunidade, o melhor refino, quanto rende o teu foco, o estado do mercado, as tuas ordens, compras, alertas e a tua ilha. Cada número abre a ferramenta respetiva.
 
@@ -93,7 +107,7 @@ Onde o teu foco rende mais hoje, entre tudo o que se refina, cria e cultiva na i
 <td valign="top">
 
 ### Item
-Preços em todas as cidades, gráficos, vendas por cidade e o Centro de Decisão, que compara todas as formas de ganhar prata com um item.
+Preços em todas as cidades, gráficos, vendas por cidade, o Centro de Decisão, que compara todas as formas de ganhar prata com um item, e a simulação de ordens: quanto custa comprar e quanto rende vender com as ordens que existem.
 
 </td>
 <td valign="top">
@@ -110,6 +124,15 @@ Segue as tuas ordens e avisa-te quando alguém te passa à frente. Alertas de pr
 <details>
 <summary><b>Ver mais imagens</b></summary>
 <br>
+
+**Inteligência económica: Capital**
+<img src="docs/imagens/capital.png" alt="Capital: onde pôr a prata, com lucro por dia, ROI e o porquê de cada escolha" />
+
+**Assistente**
+<img src="docs/imagens/assistente.png" alt="Assistente: pergunta e resposta com as contas à vista" />
+
+**Cadeia de produção**
+<img src="docs/imagens/cadeia.png" alt="Cadeia de produção: quatro formas de produzir o mesmo item, lado a lado" />
 
 **Painel**
 <img src="docs/imagens/painel.png" alt="Painel: melhor oportunidade, refino, foco do dia, estado do mercado e as tuas coisas" />

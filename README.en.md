@@ -34,6 +34,8 @@ This app combines prices from **seven cities and the Black Market** with **real 
 
 | | |
 |---|---|
+| **Economic intelligence** | Say how much silver, time and focus you have: **Capital** compares flipping, Black Market, transport, refining, crafting, enchanting, your island and focus on the same scale and tells you where to put your silver and why. The **Assistant** answers questions like «I have 5 million, where should I invest?» with the calculations shown, no AI |
+| **Net worth, market and production chain** | Your capital, stock and sales with realized and estimated profit kept apart; the best opportunities and price trends; and for each product, whether buying ready, buying refined, refining yourself or crafting the .0 and enchanting pays most. Any opportunity goes to the order simulator, Net worth or the Shopping list in one click |
 | **Dashboard** | Your day at a glance on startup: best opportunity, best refining, what your focus earns, market status, your orders, purchases, alerts and your island. Each number opens its tool |
 | **Island** | Enter your level, city, capital, focus and time and press **ANALYZE ISLAND**: what to build, what to produce on each plot, when to collect, how much to buy and sell and the net profit to expect, with three strategies, a forecast and «what if» scenarios |
 | **Trending** | Items selling at a profit: units sold in 1 h, 6 h and 24 h (in real time), the last sale, trend, the price to list at and estimated time to sell |
@@ -42,7 +44,7 @@ This app combines prices from **seven cities and the Black Market** with **real 
 | **Refining plan** | Say what you want to refine and how many: see what to buy and where, where to refine and sell, which mount to take and how much to trust the numbers, with your specialization |
 | **Craft and enchant** | Crafting with city and daily bonuses, labourer journals, your specialization and the expected quality of each piece; compares crafting enchanted with crafting the .0 and enchanting it |
 | **Focus of the day** | Where your focus pays most today across everything that can be refined, crafted or grown on your island |
-| **Item** | Prices in every city, charts, sales by city and a side-by-side comparison of every way to profit from an item |
+| **Item** | Prices in every city, charts, sales by city, a side-by-side comparison of every way to profit from an item, and an order simulator: what buying and selling really costs with the existing orders |
 | **Orders and alerts** | Tracks your orders and tells you when someone undercuts you. Price alerts on screen and, optionally, on Discord |
 
 **Also:** a shopping list by city with weight and mount, server choice (Europe, Americas or Asia), an investment plan for your capital, profit per hour of your time, zone routes, Roads of Avalon and favourites. Available in English and Portuguese.
@@ -50,6 +52,15 @@ This app combines prices from **seven cities and the Black Market** with **real 
 <details>
 <summary><b>More screenshots</b></summary>
 <br>
+
+**Economic intelligence: Capital**
+<img src="docs/imagens/capital-en.png" alt="Capital: where to put your silver, with profit per day, ROI and why each choice" />
+
+**Assistant**
+<img src="docs/imagens/assistente-en.png" alt="Assistant: question and answer with the calculations shown" />
+
+**Production chain**
+<img src="docs/imagens/cadeia-en.png" alt="Production chain: four ways to produce the same item, side by side" />
 
 **Dashboard**
 <img src="docs/imagens/painel-en.png" alt="Dashboard: best opportunity, refining, focus of the day, market status and your things" />

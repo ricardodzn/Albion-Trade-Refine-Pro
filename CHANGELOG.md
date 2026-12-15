@@ -5,6 +5,30 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [1.1.0] — 2026-12-15
+
+### Novo
+- **Inteligência económica**, área nova do menu (Inteligência), com sete separadores que partilham os mesmos motores:
+  - **Assistente:** perguntas em português ou inglês («tenho 5 milhões, onde invisto?», «quero 500 mil por dia», «refinar ou criar?», «onde gasto o foco?», «melhores oportunidades», «o que faço com o meu stock?», «a minha ilha compensa?»), respondidas pelos motores da aplicação com as contas, alternativas, riscos e fontes à vista. Sem IA generativa e sem enviar nada para fora do PC.
+  - **Capital:** compara mercado, Black Market, transporte, refinar, criar, encantar, ilha e foco com a mesma régua (lucro líquido por dia) e reparte o capital, os minutos por dia, o foco e o risco aceite. Lucro por dia, semana e mês, ROI a 30 dias, dias até recuperar o capital, prata por hora, risco, qualidade e idade dos dados, o porquê de cada escolha e o que ficou de fora. Separa o que se repete todos os dias das rondas únicas.
+  - **Património:** capital inicial, movimentos de prata (entradas, saídas, receitas, despesas, perdas), stock com a cidade onde está guardado, venda total ou parcial, operações concluídas e evolução. Lucro realizado, não realizado (estimado) e previsto sempre separados; o stock vale o preço de venda realista onde está.
+  - **Mercado:** oportunidades por prioridade (pontuação de 9 fatores × frescura dos dados), com fonte, idade, risco e fatores; tendências de preço de todos os itens com histórico (possível compra/venda, a subir, a descer, estáveis, voláteis) e «dados insuficientes» quando o histórico não chega.
+  - **Cadeia de produção:** para um produto final, compara comprar feito, comprar os refinados e criar, comprar os recursos, refinar e criar, e criar o .0 e encantar, com os passos e o custo de cada passo.
+  - **Plano de investimento** e **Lucro por hora** (vindos do Conselheiro, sem mudanças).
+- **Item › Simular ordem:** comprar já ou pedido de compra, ordem de venda ou vender já, em quaisquer cidades: preço executável contra o anunciado (cada parte ao seu preço), impostos e taxas, fila à frente, tempo só com vendas reais, e a operação completa.
+- **Ligações entre ecrãs:** do Mercado e do Capital para Simular ordem e para a Cadeia de produção; registar compras no Património; pôr as compras de uma estratégia na Lista de compras.
+
+### Alterado
+- O Conselheiro saiu da Gestão: os seus separadores estão agora na Inteligência económica.
+
+### Corrigido
+- Uma escolha numa lista com o nome «Item» podia fazer a aplicação fechar ao pesquisar outra vez (WPF).
+
+### Técnico
+- Base de dados versão 12 (tabela `CashEntries` e coluna `Trades.StorageCity`), com cópia automática antes de migrar; os dados da 1.0.0 mantêm-se.
+- Motor económico em `Core/Economy` (registo comum por dia, alocador, inteligência de mercado, cadeia de produção, simulador de ordens, assistente) sobre os motores existentes: refinar e criar vêm sempre do Plano de refino e da Criação.
+- 92 testes novos (881 no total).
+
 ## [1.0.0] — 2026-12-14
 
 ### Novo

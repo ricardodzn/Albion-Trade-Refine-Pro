@@ -43,7 +43,7 @@ Diz quanto tens e o tempo e o foco de que dispões: o **Capital** compara flip, 
 <td width="50%" valign="top">
 
 ### Património, mercado e cadeia de produção
-O teu capital, stock e vendas, com lucro realizado e estimado separados; as melhores oportunidades e tendências de preço; e, para cada produto, o que rende mais entre comprar feito, comprar os refinados, refinar tu próprio ou criar o .0 e encantar. Cada oportunidade passa para a simulação de ordens, o Património ou a Lista de compras num clique.
+O teu capital, stock e vendas, com lucro realizado e estimado separados e quanto do lucro previsto ganhaste de facto; as melhores oportunidades, quanto tempo costumam durar e as tendências de preço; e, para cada produto, o que rende mais entre comprar feito, comprar os refinados, refinar tu próprio ou criar o .0 e encantar. Cada oportunidade passa para a simulação de ordens, o Património ou a Lista de compras num clique.
 
 </td>
 </tr>

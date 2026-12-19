@@ -5,6 +5,30 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [1.2.0] — 2026-12-19
+
+### Novo
+- **Inteligência económica › Mercado › Quanto duram as oportunidades:** a aplicação volta a guardar o histórico das oportunidades e mostra, por tipo de operação, quantas apareceram nos últimos 7 dias, quanto duram (mediana), quantas duraram 1 h e 6 h, o lucro médio e como acabaram (ainda rentáveis, pioraram, desapareceram). Só grava quando o motor de mercado já calculou, com o intervalo e os dias das Configurações.
+- **Património › Previsto vs realizado:** das vendas com previsão (compras registadas a partir do Mercado ou de Simular ordem), quanto do lucro previsto se realizou, quantas chegaram ao previsto e quantas deram lucro; coluna «Lucro previsto» nas operações concluídas.
+
+### Alterado
+- **Preço de venda mais prudente:** nunca passa o preço médio das vendas reais (antes podia ir até 15 % acima). Afeta Em alta, Flip, Refino, Criação, Foco do dia, Ilha e Inteligência económica.
+- **Qualidade esperada na Criação:** com ordem de venda, só conta uma qualidade (Bom, Notável…) que se tem vendido nessa cidade.
+- **Alertas inteligentes, Plano de investimento, Lucro por hora e Mercado da Inteligência económica** calculam refinar com o Plano de refino (sem foco, 50 unidades) e criar com a tua especialização, a cidade com bónus e os bónus do dia, como os ecrãs Refino e Criação.
+- **Item › Centro de Decisão:** refinar e fabricar com os mesmos motores, sem foco.
+
+### Corrigido
+- O refino do motor de mercado contava foco que o jogador pode não ter e 100 unidades: os alertas e o Plano de investimento mostravam lucros de milhões em refino.
+- A criação do motor de mercado e do Centro de Decisão ignorava a cidade com bónus e os bónus do dia, e ficava por baixo.
+- O ranking do Simulador manual do Refino e o Bónus de refino escolhiam sozinhos Caerleon e Brecilien para comprar e vender (o Plano de refino só as usa quando se pedem, porque se pode perder a carga no caminho); uma cidade escolhida à mão continua a contar.
+- Texto cortado na coluna «Tendência» do Mercado da Inteligência económica.
+
+### Técnico
+- `Services/OpportunityHistoryRecorder`, `OpportunityEpisodes.Summarize`, `ProfitAnalytics.PredictionHits`, `CraftingSettings.ForPlayer` (definições de criação partilhadas), `RankingSettings.IncludeRiskyCities`.
+- Validação dos motores de refino e criação com dados reais em `docs/validacao-motores.md`.
+- Base de dados sem alterações (versão 12).
+- 12 testes novos (893 no total).
+
 ## [1.1.0] — 2026-12-15
 
 ### Novo

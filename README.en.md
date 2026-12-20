@@ -42,7 +42,7 @@ This app combines prices from **seven cities and the Black Market** with **real 
 | **Flip** | Choose where you buy and where you sell: between cities, within one city or to the Black Market |
 | **Refining bonuses** | Where to refine each resource, how much returns and what is worth it today, including the game's daily bonuses (you set them once a day) |
 | **Refining plan** | Say what you want to refine and how many: see what to buy and where, where to refine and sell, which mount to take and how much to trust the numbers, with your specialization |
-| **Craft and enchant** | Crafting with city and daily bonuses, labourer journals, your specialization and the expected quality of each piece; compares crafting enchanted with crafting the .0 and enchanting it |
+| **Craft and enchant** | Crafting with city and daily bonuses, labourer journals, your specialization and the expected quality of each piece; compares crafting enchanted with crafting the .0 and enchanting it; shows the fame of each craft (with Premium), what each 1,000 fame costs and how much fame you can make per day, and can avoid Caerleon and Brecilien |
 | **Focus of the day** | Where your focus pays most today across everything that can be refined, crafted or grown on your island |
 | **Item** | Prices in every city, charts, sales by city, a side-by-side comparison of every way to profit from an item, and an order simulator: what buying and selling really costs with the existing orders |
 | **Orders and alerts** | Tracks your orders and tells you when someone undercuts you. Price alerts on screen and, optionally, on Discord |

@@ -5,6 +5,37 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [1.3.0] — 2026-12-20
+
+### Novo
+- **Inteligência económica › Mercado:** cada oportunidade mostra há quanto tempo está aberta e quantas vezes apareceu nos últimos 7 dias.
+- **Capital:** sem minutos por atividade, a prata por hora tem uma ligação «Indicar tempos» que abre o Lucro por hora.
+- **Capital › «Contar diários»:** opção (desligada por defeito, como na Criação) que soma ao criar a prata dos diários de trabalhador que a fama enche. Quando está ligada, as notas do Capital e do Assistente dizem que é preciso ter trabalhadores.
+- **Capital › «Evitar Caerleon e Brecilien»:** a mesma opção da Criação (desligada por defeito). Com dados reais, a maior parte das opções de criar passa por Caerleon, Brecilien ou o Black Market (229 de 248); evitando-as, o lucro somado cai para cerca de um quarto. Com a opção desligada, o resumo do Capital diz quantas atividades do plano passam por essas zonas.
+- **Cidades de risco à vista:** a Criação avisa quando comprar, criar ou vender passa por Caerleon, Brecilien ou o Black Market (zonas onde se perde a carga; a cidade com bónus de comida e poções fica lá); no Capital e no Assistente, refinar e criar por esses sítios soma 15 de risco e diz porquê.
+- **Criação › «Evitar Caerleon e Brecilien»:** opção (desligada por defeito) que não compra nem vende em Caerleon, Brecilien ou no Black Market e cria na melhor cidade com bónus fora delas. A Criação lembra esta opção e «Contar diários» entre sessões.
+- **Mercado › Quanto duram as oportunidades:** passa a incluir refinar e criar (o motor interno usa os motores validados desde a 1.2.0).
+- **Foco do dia:** as linhas que passam por Caerleon, Brecilien ou o Black Market dizem-no. Coluna «Fama» (fama de criação das unidades) e o total de fama de criação do dia no resumo. O cartão do Foco do dia no Painel também mostra a fama de criação e avisa quando a primeira escolha passa por zonas de risco.
+- **Assistente:** responde a «onde ganho fama de criação?» com o motor da Criação: mais fama por dia (limitada às vendas), custo ou lucro por cada 1 000 de fama e o que dá fama e ainda lucro.
+- **Fama com Premium:** com Premium o jogo dá +50 % de fama; a Criação, o Foco do dia e o Assistente passam a contá-lo (os diários continuam a encher com a fama base).
+- **Assistente › onde investir:** diz quanta mercadoria o plano pede para vender por dia (também no objetivo de lucro por dia) (o mesmo aviso do Capital).
+- **Interface:** os cartões de indicadores do Painel, do Capital, do Património, do Plano de investimento, do Foco do dia e da Ilha entram um a um (≤ 240 ms no total; respeita «Animações suaves» e a definição do Windows).
+- **Criação › fama:** colunas «Fama» e «Por 1 000 de fama» (lucro ou custo por cada 1 000 de fama de criação, com o +50 % do Premium se o tens) e ordenação «Mais lucro por fama», para subir a especialização ganhando ou gastando o mínimo de prata. Coluna «Fama/dia» e ordenação «Mais fama por dia» (limitada a 30 % das vendas reais) para subir depressa. Ao escolher «Mais fama por dia», «Só com lucro» desliga-se (a fama mais rápida costuma custar prata). O detalhe de cada linha explica a fama (total, custo ou lucro por cada 1 000 e fama por dia). Nas ordenações de fama, o resumo lembra que «Contar diários» soma a prata dos diários que a fama enche.
+
+### Corrigido
+- **Interface:** na Criação, as colunas de fama só aparecem nas ordenações de fama, «Lucro/foco» só com «Com foco» e «Diários» só com «Contar diários» (a tabela tinha demasiadas colunas e cortava os títulos); no Capital, as opções «Contar diários» e «Evitar Caerleon e Brecilien» ficam numa linha própria; no Mercado, a idade dos preços e o histórico da oportunidade ficam numa só linha (a terceira linha ficava cortada) e «Fonte: ?» passa a «Fonte: sem registo».
+- **Assistente › onde gastar o foco:** usava as opções do Capital (com Caerleon e Brecilien) e podia divergir do Foco do dia; passa a usar o mesmo cálculo, a mesma escolha de cidades e a ilha, como o Foco do dia e o Painel.
+- **Foco do dia:** a caixa «Incluir Caerleon e Brecilien» (desligada por defeito) só valia para refinar; a criação ignorava-a e recomendava, por exemplo, comida criada em Caerleon. Passa a valer para as duas, também no cartão do Painel (que usa a mesma escolha, agora guardada nas definições) (dados reais: o lucro do plano de foco passou de ≈ 1,9 M para ≈ 595 mil, sem zonas de risco).
+- **Quanto duram as oportunidades:** enquanto nenhuma oportunidade de um tipo acabou, a duração típica aparece como mínimo («≥ 40 min») em vez de «0 min».
+- A explicação «Selecionada porque …» do Mercado da Inteligência económica aparecia em português na versão inglesa.
+
+### Técnico
+- `tools/ensaios`: programa de ensaios com dados reais (sempre sobre uma cópia da base de dados; recusa a verdadeira), com modos para validar cálculos, comparar ecrãs e tirar imagens.
+- `Controls/BindingProxy` (visibilidade de colunas), `Motion.Stagger`, `CraftingResult.Fame`/`PlayerFame`/`FamePerDay`, `CraftingSettings.AvoidRiskyCities`, `OpportunityEpisodes.Track`.
+- Definições novas: `CraftingIncludeJournals`, `CraftingAvoidRiskyCities`, `EconomyIncludeJournals`, `EconomyAvoidRiskyCities`, `FocusIncludeRiskyCities` (todas desligadas por defeito).
+- Auditoria em `docs/auditoria-1.2.md`; base de dados sem alterações (versão 12).
+- 17 testes novos (910 no total).
+
 ## [1.2.0] — 2026-12-19
 
 ### Novo

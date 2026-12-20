@@ -93,7 +93,7 @@ Dizes o que queres refinar e quantas unidades: vês o que comprar e onde, onde r
 <td valign="top">
 
 ### Criar e encantar
-Criação com os bónus das cidades e do dia, os diários de trabalhador, a tua especialização e a qualidade esperada de cada peça. Compara criar já encantado com criar o .0 e encantar.
+Criação com os bónus das cidades e do dia, os diários de trabalhador, a tua especialização e a qualidade esperada de cada peça. Compara criar já encantado com criar o .0 e encantar. Mostra a fama de cada criação (com o Premium), quanto custa cada 1 000 de fama e quanta fama podes fazer por dia, e pode evitar Caerleon e Brecilien.
 
 </td>
 <td valign="top">

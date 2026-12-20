@@ -5,6 +5,28 @@ Formato: [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) · versões
 
 ## [Por lançar]
 
+## [1.3.1] — 2026-12-20
+
+### Corrigido
+- **Plurais:** o Painel, a Lista de compras, os alertas inteligentes, os avisos de ordens, a Criação e o GPS de viagem deixam de escrever «ultrapassada(s)», «cidade(s)», «aviso(s) novo(s)», «unidade(s)», «fabrico(s)» e «viagem(ns)», as mensagens sobre o histórico e as previsões («só 1 dia de histórico»), as explicações da Ilha («2 lotes», «1 casa», «3 dias extra», «Fica 1 lote livre») e a leitura do Quadro do Destino; usam o singular ou o plural certo, também em inglês.
+- **As minhas ordens:** «1 ordem(ns) a vigiar, 0 ultrapassada(s)» passa a ter o plural certo («1 ordem», «3 ordens», «1 ultrapassada»), e a frase com os avisos desligados também passa a estar traduzida em inglês.
+- **As minhas ordens:** sem ordens, a tabela vazia (só cabeçalhos) deixa de aparecer; a frase de cima já explica que não há nada a vigiar.
+- **Património:** sem registos, o gráfico de evolução ocupava ≈ 250 px vazios; passa a uma frase curta e o resto do ecrã sobe.
+- **Ilha:** a 1280 px o campo «Objetivo» ficava sozinho numa linha; passa para o cabeçalho, junto do botão «ANALISAR ILHA».
+- **Em alta e Flip:** a coluna «Tendência» dizia «vende em imediata»; passa a «venda imediata» (e «vende em ≈ 5 h» quando demora); a 1500 px a tabela já cabe sem barra horizontal.
+- **Em alta, Flip e Painel:** um item caro com poucas vendas (ex.: Mamute T8, 0,7 vendas por dia) aparecia em primeiro com «+15,97 M por dia», uma média de 0,2 unidades por dia. O lucro por dia só existe agora quando a tua parte das vendas chega a uma unidade por dia; esses negócios ocasionais continuam visíveis pelo lucro por unidade e pelo lucro total, com «ocasional» na coluna «Lucro por dia».
+- **Painel:** o cartão «Melhor oportunidade» passa a avisar quando o flip leva a carga por zonas onde se perde (por exemplo, de uma cidade real até ao Black Market), como os outros cartões.
+- **Flip:** com o Black Market como destino, «Como vendes» mostrava «Ordem de venda» embora a venda ao Black Market seja sempre imediata, e ficava sozinho numa linha; agora esconde-se nessa rota.
+- **Foco do dia:** a coluna «Fama» só aparece quando o plano tem criações que dão fama (antes ficava cheia de «—» e espremia as outras colunas).
+- **Plano de refino:** a 1280 px o botão «A minha especialização» ficava sozinho numa linha; passa para a última linha, junto de «Incluir Caerleon e Brecilien».
+- **Histórico de oportunidades:** com a aplicação fechada, as oportunidades ficavam «abertas» e, ao reabrir, «aberta há …» e a duração típica contavam as horas fechadas. Um episódio sem observação há mais de 1 h (ou 3 intervalos de gravação) só conta até à última vez que foi visto; ao gravar, fecha nessa hora e, se a oportunidade voltar, começa um episódio novo (a pausa deixa de contar como tempo aberto).
+- **Tabelas:** em janelas estreitas (1280 px) as colunas encolhiam até cortar títulos e valores (muito visível na Criação); agora mantêm a largura e a tabela desliza na horizontal. Vale para as tabelas de todos os ecrãs com uma coluna elástica.
+
+### Técnico
+- `Core/Localization/Plural` (singular ou plural certo), `Controls/BindingProxy` também no Foco do dia, `MarketFlip.MinUnitsPerDay`, `OpportunityEpisodes.IsLive` e `RecordRadarAsync(staleAfter)`.
+- Ensaios novos em `tools/ensaios`: `ecra <Nome>`, `flips`, `historia`, `ordens`, `focotres`, `focopainel`, `resumos`.
+- Base de dados sem alterações (versão 12); 19 testes novos (929 no total).
+
 ## [1.3.0] — 2026-12-20
 
 ### Novo
